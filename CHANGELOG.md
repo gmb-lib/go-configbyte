@@ -10,7 +10,12 @@ uses it.
 
 ### Changed
 
-- **go-authbyte v0.50.0** (was v0.46.0): the proof check honours `X-Forwarded-Proto` and `X-Forwarded-Host` only from a proxy the service trusts (`REVERSE_PROXY_TRUSTED_IPS`, judged on the connection's own peer). A service that takes this version inherits it and, behind a TLS-ending proxy, must list that proxy there. Built with Go 1.27.5.
+- **go-platform-kit v1.15.0, Azugo v0.52.1, Azugo Core v0.52.1 and fasthttp v1.83.0**, with the remaining dependency
+  graph refreshed. A service that takes this version inherits Azugo v0.52: read go-platform-kit v1.15.0's entry for what
+  it changes (cookies secure by default and `CookieDefaultSecurity()` removed, the request context after the request
+  ends, forwarded headers read from the right).
+- **go-authbyte v0.51.0** (was v0.46.0; v0.51.0 carries Azugo v0.52 and otelhttp v0.73.0, whose client spans are named
+  by the method alone, `GET` for `HTTP GET`). From v0.50.0 on, the proof check honours `X-Forwarded-Proto` and `X-Forwarded-Host` only from a proxy the service trusts (`REVERSE_PROXY_TRUSTED_IPS`, judged on the connection's own peer). A service that takes this version inherits it and, behind a TLS-ending proxy, must list that proxy there. Built with Go 1.27.5.
 
 ## v0.5.0
 
