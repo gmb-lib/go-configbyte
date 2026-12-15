@@ -1,11 +1,11 @@
 module github.com/gmb-lib/go-configbyte
 
-go 1.27.4
+go 1.27.5
 
 require (
 	azugo.io/azugo v0.50.2
 	azugo.io/core v0.50.1
-	github.com/gmb-lib/go-authbyte v0.46.0
+	github.com/gmb-lib/go-authbyte v0.50.0
 	github.com/gmb-lib/go-platform-kit v1.13.0
 	github.com/go-quicktest/qt v1.102.0
 	github.com/valyala/fasthttp v1.79.0

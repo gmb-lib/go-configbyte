@@ -4,6 +4,14 @@ Notable changes to this library, newest first. Versions are git tags; this file 
 for whoever bumps the dependency — what changed, and what it means for code that already
 uses it.
 
+## v0.6.0
+
+**Requires Go 1.27.5** (was 1.27.4).
+
+### Changed
+
+- **go-authbyte v0.50.0** (was v0.46.0): the proof check honours `X-Forwarded-Proto` and `X-Forwarded-Host` only from a proxy the service trusts (`REVERSE_PROXY_TRUSTED_IPS`, judged on the connection's own peer). A service that takes this version inherits it and, behind a TLS-ending proxy, must list that proxy there. Built with Go 1.27.5.
+
 ## v0.5.0
 
 **Requires Go 1.27.4** (was 1.27.3) **and brings Azugo v0.50** to a service that imports `configserver`. No exported symbol or signature changed.
